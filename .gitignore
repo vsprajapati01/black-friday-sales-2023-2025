@@ -1,0 +1,7 @@
+_source/
+__pycache__/
+.venv/
+*.pyc
+.DS_Store
+# Full 408k file is 88 MB — keep it out of Git, download from Kaggle (link in README)
+data/purchases.csv
